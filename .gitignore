@@ -1,0 +1,29 @@
+# Local environments
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Local secrets and runtime config
+.env
+.twitchpulse_tokens.json
+config.json
+
+# Editor/project local files
+.idea/
+.vscode/
+
+# Legacy source archive kept locally, not in the rebuilt repo
+*.zip
+*.bundle
+TwitchPointBot-main/
+updater_and_runner.bat

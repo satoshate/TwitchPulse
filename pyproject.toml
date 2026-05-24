@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "twitchpulse"
+version = "0.1.0"
+description = "Twitch Channel Points to safe Windows input dispatcher"
+requires-python = ">=3.11"
+dependencies = [
+  "aiohttp>=3.12",
+  "websockets>=14",
+  "psutil>=6",
+]
+
+[project.scripts]
+twitchpulse = "twitchpulse.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

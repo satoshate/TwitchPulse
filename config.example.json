@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "twitch": {
+    "channel_login": "your_channel_login",
+    "client_id": "your_client_id",
+    "token_path": ".twitchpulse_tokens.json",
+    "scopes": ["channel:read:redemptions"]
+  },
+  "runtime": {
+    "dry_run": true,
+    "log_level": "INFO",
+    "duplicate_ttl_seconds": 600
+  },
+  "targeting": {
+    "allow_active_window_fallback": false
+  },
+  "profiles": [
+    {
+      "name": "Roblox",
+      "processes": ["RobloxPlayerBeta.exe"],
+      "title_patterns": ["Roblox"],
+      "focus_before_input": true,
+      "rate_limit_seconds": 1.0,
+      "rewards": {
+        "Jump": "space",
+        "Move Forward": "hold:w:0.75",
+        "Left Click": "mouse:left"
+      }
+    }
+  ]
+}
+

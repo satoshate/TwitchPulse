@@ -1,0 +1,4 @@
+aiohttp>=3.12
+websockets>=14
+psutil>=6
+
